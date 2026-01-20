@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package user_service;
+
+service UserService {
+    rpc CreateUser (CreateUserPayload) returns (CreateUserResponse);
+}
+
+message CreateUserPayload {
+    string name = 1;
+}
+
+message CreateUserResponse {
+    int32 id = 1;
+}
